@@ -1,0 +1,279 @@
+{
+  "description": "Selected Nintendo Switch ports for tico. Ports only: you must provide game data from a copy you own, following each project's instructions.",
+  "name": "Hao Switch Ports",
+  "packages": [
+    {
+      "author": "simplePsyduck",
+      "category": "port",
+      "description": "Project: https://github.com/simplePsyduck/CardWars_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "cardwars_nx",
+      "install": "switch/cardwars_nx",
+      "name": "Adventure Time: Card Wars",
+      "size": 4254191,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/simplePsyduck/CardWars_nx/releases/download/v1.2/cardwars_nx.nro",
+      "version": "1.2"
+    },
+    {
+      "author": "simplePsyduck",
+      "category": "port",
+      "description": "Project: https://github.com/simplePsyduck/cwkingdom_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "cwkingdom_nx",
+      "install": "switch/cwkingdom_nx",
+      "name": "Adventure Time: Card Wars Kingdom",
+      "size": 20024004,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/simplePsyduck/cwkingdom_nx/releases/download/v1.0/cwkingdom_nx.nro",
+      "version": "1.0"
+    },
+    {
+      "author": "hazevauks",
+      "category": "port",
+      "description": "Project: https://github.com/hazevauks/amateursurgeon4_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "amateursurgeon4_nx",
+      "install": "switch/amateursurgeon4_nx",
+      "name": "Amateur Surgeon 4",
+      "size": 7967397,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/hazevauks/amateursurgeon4_nx/releases/download/v1.0/amateursurgeon4_nx.nro",
+      "version": "v1.0"
+    },
+    {
+      "author": "boraeskicioglu",
+      "category": "port",
+      "description": "Project: https://github.com/boraeskicioglu/tasm2_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "tasm2_nx",
+      "install": "switch/tasm2_nx",
+      "name": "The Amazing Spider-Man 2",
+      "size": 4150070,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/boraeskicioglu/tasm2_nx/releases/download/1.0.0/tasm2_nx.nro",
+      "version": "1.0.0"
+    },
+    {
+      "author": "markaurel13",
+      "category": "port",
+      "description": "Project: https://github.com/markaurel13/abstarwars2_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "abstarwars2_nx",
+      "install": "switch/abstarwars2_nx",
+      "name": "Angry Birds: Star Wars 2",
+      "size": 4208681,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/markaurel13/abstarwars2_nx/releases/download/1.0.2/abstarwars2_nx.nro",
+      "version": "1.0.2"
+    },
+    {
+      "author": "7UNC46",
+      "category": "port",
+      "description": "Project: https://github.com/7UNC46/a5_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "a5_nx",
+      "install": "switch/a5_nx",
+      "name": "Asphalt 5 HD",
+      "size": 4078053,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/7UNC46/a5_nx/releases/download/0.3.0/a5_nx.nro",
+      "version": "0.3.0"
+    },
+    {
+      "author": "7UNC46",
+      "category": "port",
+      "description": "Project: https://github.com/7UNC46/a6_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "a6_nx",
+      "install": "switch/a6_nx",
+      "name": "Asphalt 6: Adrenaline",
+      "size": 4082547,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/7UNC46/a6_nx/releases/download/0.8.0/a6_nx.nro",
+      "version": "0.8.0"
+    },
+    {
+      "author": "7UNC46",
+      "category": "port",
+      "description": "Project: https://github.com/7UNC46/a7_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "a7_nx",
+      "install": "switch/a7_nx",
+      "name": "Asphalt 7: Heat",
+      "size": 4057226,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/7UNC46/a7_nx/releases/download/0.2.0/a7_nx.nro",
+      "version": "0.2.0"
+    },
+    {
+      "author": "iqbalriz",
+      "category": "port",
+      "description": "Project: https://github.com/iqbalriz/assassinscreed_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "assassinscreed_nx",
+      "install": "switch/assassinscreed_nx",
+      "name": "Assassin's Creed: Altair's Chronicles HD",
+      "size": 5029324,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/iqbalriz/assassinscreed_nx/releases/download/0.1.1/assassinscreed_nx.nro",
+      "version": "0.1.1"
+    },
+    {
+      "author": "r4lix",
+      "category": "port",
+      "description": "Project: https://github.com/r4lix/codboz-nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "codboz",
+      "install": "switch/codboz",
+      "name": "Call of Duty: Black Ops Zombies",
+      "size": 9128133,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/r4lix/codboz-nx/releases/download/v1.0.0/codboz.nro",
+      "version": "v1.0.0"
+    },
+    {
+      "author": "iqbalriz",
+      "category": "port",
+      "description": "Project: https://github.com/iqbalriz/costumequest_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "costumequest_nx",
+      "install": "switch/costumequest_nx",
+      "name": "Costume Quest",
+      "size": 4053407,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/iqbalriz/costumequest_nx/releases/download/0.1.0/costumequest_nx.nro",
+      "version": "0.1.0"
+    },
+    {
+      "author": "hazevauks",
+      "category": "port",
+      "description": "Project: https://github.com/hazevauks/dantheman_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "dantheman_nx",
+      "install": "switch/dantheman_nx",
+      "name": "Dan The Man",
+      "size": 4062868,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/hazevauks/dantheman_nx/releases/download/v0.2.0/dantheman_nx.nro",
+      "version": "v0.2.0"
+    },
+    {
+      "author": "hazevauks",
+      "category": "port",
+      "description": "Project: https://github.com/hazevauks/deadspace_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "deadspace_nx",
+      "install": "switch/deadspace_nx",
+      "name": "Dead Space: Sabotage",
+      "size": 4042343,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/hazevauks/deadspace_nx/releases/download/v0.1.5/deadspace_nx.nro",
+      "version": "v0.1.5"
+    },
+    {
+      "author": "Thorhax",
+      "category": "port",
+      "description": "Project: https://github.com/Thorhax/Ducktales-NX - Provide game data from a copy you own, as the project instructions say.",
+      "id": "ducktales_nx",
+      "install": "switch/ducktales_nx",
+      "name": "DuckTales: Remastered",
+      "size": 4061583,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/Thorhax/Ducktales-NX/releases/download/v1.3.0/ducktales_nx.nro",
+      "version": "v1.3.0"
+    },
+    {
+      "author": "iqbalriz",
+      "category": "port",
+      "description": "Project: https://github.com/iqbalriz/dungeonhunter_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "dungeonhunter_nx",
+      "install": "switch/dungeonhunter_nx",
+      "name": "Dungeon Hunter",
+      "size": 5047413,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/iqbalriz/dungeonhunter_nx/releases/download/0.1.0/dungeonhunter_nx.nro",
+      "version": "0.1.0"
+    },
+    {
+      "author": "iqbalriz",
+      "category": "port",
+      "description": "Project: https://github.com/iqbalriz/dungeonhunter2_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "dungeonhunter2_nx",
+      "install": "switch/dungeonhunter2_nx",
+      "name": "Dungeon Hunter 2",
+      "size": 5544469,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/iqbalriz/dungeonhunter2_nx/releases/download/0.1.0/dungeonhunter2_nx.nro",
+      "version": "0.1.0"
+    },
+    {
+      "author": "iqbalriz",
+      "category": "port",
+      "description": "Project: https://github.com/iqbalriz/gangstarmiami_nx - Provide game data from a copy you own, as the project instructions say.",
+      "id": "gangstarmiami_nx",
+      "install": "switch/gangstarmiami_nx",
+      "name": "Gangstar: Miami Vindication",
+      "size": 5075354,
+      "tagline": "Switch port - needs your own game data",
+      "tags": [
+        "android"
+      ],
+      "type": "nro",
+      "url": "https://github.com/iqbalriz/gangstarmiami_nx/releases/download/0.1.0/gangstarmiami_nx.nro",
+      "version": "0.1.0"
+    }
+  ],
+  "schema": 1
+}
